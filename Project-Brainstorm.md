@@ -10,14 +10,10 @@
 
 5. Inspiration Gallery (DIY projects)
 
-GAMES --> 
 
 - Quiz Game
 
-
 **Electric Vehicle vs. Gas: Pricing Generator**
-- Wireframes
-- Tech Stack
-- Research
-- User Stories
-- 
+- Wireframes: Darlene/Alissa
+- Research: Alissa/Claudia
+- User Stories: Nick
