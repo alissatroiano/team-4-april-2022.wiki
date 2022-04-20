@@ -4,7 +4,7 @@
 
 2. Second-Hand Giveaway (similar to Mercari, Poshmark, etc.)
 
-3. Electric Vehicle vs. Gas: Pricing Generator (NPG, Fuel)
+**3. Electric Vehicle vs. Gas: Pricing Generator (NPG, Fuel)**
 
 4. Composting
 
@@ -12,4 +12,9 @@
 
 GAMES --> 
 
-- QuizGame
+- Quiz Game
+
+
+Electric Vehicle vs. Gas: Pricing Generator 
+- Wireframes
+- Stack?
