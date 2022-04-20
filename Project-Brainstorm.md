@@ -15,6 +15,9 @@ GAMES -->
 - Quiz Game
 
 
-Electric Vehicle vs. Gas: Pricing Generator 
+**Electric Vehicle vs. Gas: Pricing Generator**
 - Wireframes
-- Stack?
+- Tech Stack
+- Research
+- User Stories
+- 
